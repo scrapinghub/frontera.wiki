@@ -1,1 +1,1 @@
-Welcome to the frontera wiki!
+The frontera documentation can be found [here](https://frontera.readthedocs.io/en/v0.2.0/index.html). 
